@@ -1,0 +1,145 @@
+:root{
+      --primary-color: #42200b;
+  --secondary-color: #ffc135;
+  --button-color: #df1c1c;
+  --text-dark: #212529;
+  --white: #ffffff;
+  --max-width: 1200px;
+  --header-font-1: "Alfa Slab One", serif;
+  --header-font-2: "Bebas Neue", sans-serif;
+}
+@media(max-width:1065px){
+    .buttons .menu{
+        position: relative;
+        width: 100%;
+        z-index: 10;
+
+    }
+}
+@media(max-width:980px){
+    header{
+        overflow-y: hidden;
+    }
+     nav ul {
+        display: none;
+        display:flex;
+        justify-content: center;
+        align-items: center;
+        height: 0;
+        flex-direction: column;
+        position: relative;
+        top: 8rem;
+        /* clip-path: polygon(0 0, 100% 0, 100% 100%, 0% 100%); */
+       /* clip-path: polygon(0 0, 100% 0, 100% 13%, 0 12%);  */
+     }
+     .ouvrirMenu{
+        height: 200px;
+        top: 3rem;
+        display: block;
+        transition: 1s ease-in-out;
+        -webkit-transition: 1s ease-in-out;
+        -moz-transition: 1s ease-in-out;
+        -ms-transition: 1s ease-in-out;
+        -o-transition: 1s ease-in-out;
+    }
+     nav{
+        display: flex;
+        align-items: flex-start;
+     }
+     .logo{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+   
+     }
+     .menu{
+        display: block;
+     }
+     .close{
+        display: block;
+     }
+      swiper-slide .text .img{
+            bottom: 0rem;
+        }
+        swiper-container{
+            height: 700px;
+        }
+ 
+        .voirplus{
+            position: relative;
+            top: 14rem;
+        }
+        .presentationqlqBurger .img1,.presentationqlqBurger .img2,.presentationqlqBurger .img3,.presentationqlqBurger .img4{
+            width: 100%;
+        }
+        .notesclients {
+            gap: 0.8rem;
+            width: 100%;
+        }
+
+ .notesclients .box1,.notesclients .box2,.notesclients .box3,.notesclients .box4 {
+    width: 35%;
+    min-width: 250px; 
+    font-size: 0.9rem;
+  }
+     
+}
+@media (max-width:465px) {
+
+        .voirplus{
+            top: 13rem;
+        }
+        swiper-container{
+            height: 800px;
+        }
+        .img img{
+            width: 300px;
+        }
+        .price{
+            transform: translateY(-150px);
+            -webkit-transform: translateY(-179px);
+            -moz-transform: translateY(-150px);
+            -ms-transform: translateY(-150px);
+            -o-transform: translateY(-150px);
+            margin-left: -6rem;
+        
+        }
+        swiper-slide .text{
+            grid-template-columns: repeat(auto-fit, minmax(460px, 1fr));
+        }
+        .boxs{
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(150px, 1fr));
+            gap: 2rem;
+        }
+        .boxstyle{
+            width: 150px;
+            height: 100%;
+        }
+        .image img{
+            width: 100px;
+        }
+        .actualPrice{
+            top:83%;
+            left:.5rem;
+        }
+        .color{
+            margin-left: .4rem;
+        }
+           .notesclients {
+            gap: 0.8rem;
+            width: 100%;
+        }
+
+        .notesclients .box1,.notesclients .box2,.notesclients .box3,.notesclients .box4 {
+            width: 95%;
+            min-width: 250px; 
+            font-size: 0.9rem;
+        }
+
+}
+@media(max-width:420px){
+    .p{
+        margin-right: 8rem;
+    }
+}

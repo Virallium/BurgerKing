@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="Description" content="lorem lorem lorem">
+    <meta http-equiv="X-UA-compatible" content="IE-edge">
+    <meta property="article:author" content="article">
+    <meta name="robots" content="index, follow">
+    <meta property=" og:title" content="lorem lorem lorem">
+    <meta property="og:site_name" content="kitokodevwork">
+    <meta property="og: image" content="https://votresite.com/image.jpg">
+    <meta property="og: url" content="https://monsite.com">
+    <meta property="og: locale" content="fr_FR">
+    <link rel="shortcut icon" href="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHcjv0wmeIzNl0MAwpCZ77X3qzKnyuufZZ0w&s" type="image/x-icon">
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "LocalBusiness",
+            "name": "Burger King",
+            "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSHcjv0wmeIzNl0MAwpCZ77X3qzKnyuufZZ0w&s",
+            "@id": "https://kitokodevwork.com", 
+            "url":"https://kitokodevwork.com",
+            "telephone": "+243853514069",
+            "priceRange":"$",
+            "adress":{
+                "@type": "PostalAddress",
+                "streetAdress": "Avenue Kisantu Selembao",
+                "adressLocality": "kinshasa", 
+                "adressCountry": "CD"
+            },
+            "openingHourspecification":[{
+            "@type":"openingHourspecification", "dayOfweek":
+            ["Monday", "Tuesday", "Wednesday", "thursday", "friday", "saturday", "sunday"],
+            "opens":"08:00",
+            "closes":"18:00"
+            }], 
+            "sameAs":[
+                    "https://www.facebook.com/kitokodevwork",
+                    "https://www.intagram.com/kitokodevwork"
+                ]
+        }        
+    </script>
+    <title>Dom</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="media.css">
+    <script type="module" src="function.js"></script>
+    <script type="module" src="data.js"></script>
+    <script type="module" src="index.js"></script>
+    <script type="module" src="logic.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon" href="https://images.seeklogo.com/logo-png/47/1/going-logo-png_seeklogo-476319.png" type="image/x-icon">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <!--GOOGLE FONT OK-->
+    <!--fontAwesome OK-->
+    <!--Typing script-->
+    <!--Swiperjs OK-->
+    <!--Localisation OK-->
+    <!--Filtre recherche OK-->
+    <!--slider images OK-->
+    <!--comparaison image OK-->
+    <!--clippath OK-->
+    <!--Whats'APP OK-->
+    <!--facebook OK-->
+    <!--tiktok & insta OK-->
+    <!--scroll animation-->
+    <!--load animations OK-->
+    <!--ACCUEIL PRODUITS APROPOS(LOCALISATION) CONTACT-->
+    <!--VIDEO OK-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="logo"><img src="photos/logo-white.png" alt="" width="150px"></div>
+            <ul>
+                <li><a href="index.html" class="activelink">Accueil</a></li>
+                <li><a href="produits.html">Produits</a></li>
+                <li><a href="Apropos.html">A propos</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="buttons">
+                <div class="darkswitch">
+                    <div class="moon"><i class="fa-solid fa-moon"></i></div>
+                    <div class="sun"><i class="fa-solid fa-sun"></i></div>
+                </div>
+                <div class="menu"><i class="fa-solid fa-bars"></i></div>
+                <div class="close"><i class="fa-solid fa-xmark"></i></div>
+            </div>
+        </nav>
+    </header>
+    <section class="preload">
+        <div class="preloader">
+            <h2>Burger King...</h2>
+            <div class="loader"></div>
+            <div class="preloaderbeforeleft"><img src="photos/shape-1.png" alt=""></div>
+        <div class="preloaderbeforeright"><img src="photos/shape-2.png" alt=""></div>
+        <div class="preloaderbeforebottomleft"><img src="photos/shape-4.png" alt=""></div>
+        <div class="preloaderbeforebottomright"><img src="photos/shape-6.png" alt=""></div>
+        </div>
+    </section>
+  <swiper-container style="--swiper-navigation-color: #fff; --swiper-pagination-color: #fff" class="mySwiper" id="myswiper"
+    speed="600" parallax="true" pagination="true" pagination-clickable="true" navigation="true">
+    <div slot="container-start" class="parallax-bg"
+      style="background-image: url(photos/header-bg.jpg);" data-swiper-parallax="-23%"></div>
+
+    <swiper-slide>
+      <div class="title  title1" data-aos="fade-up" data-aos-duration="2000" data-swiper-parallax="-300">Slide 1</div>
+      <div class="subtitle subtitle1" data-aos="fade-up" data-aos-duration="2000" data-swiper-parallax="-200">Subtitle</div>
+      <div class="text" data-swiper-parallax="-100">
+        <div class="p pp">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+                dictum mattis velit, sit amet faucibus felis iaculis nec. Nulla
+                laoreet justo vitae porttitor porttitor. Suspendisse in sem justo.
+                Integer laoreet magna nec elit suscipit, ac laoreet nibh euismod.
+                Aliquam hendrerit lorem at elit facilisis rutrum. Ut at
+                ullamcorper velit. Nulla ligula nisi, imperdiet ut lacinia nec,
+                tincidunt ut libero. Aenean feugiat non eros quis feugiat.
+            </p>
+            <a href="produits.html" class="voirplus ScrollAnimate"><span>Voir plus</span></a>
+        </div>
+        <div class="img">
+            <img src="photos/prod4.png" alt="produit-4" width="400px">
+            <span class="price">
+                <p>$5.<small>99</small><br></p>
+                <h2>Seulement</h2>
+            </span>
+        </div>
+      </div>
+    </swiper-slide>
+    <swiper-slide>
+      <div class="title" data-aos="fade-up" data-aos-duration="2000" data-swiper-parallax="-300">Slide 2</div>
+      <div class="subtitle" data-aos="fade-up" data-aos-duration="2000" data-swiper-parallax="-200">Subtitle</div>
+      <div class="text" data-aos="fade-up" data-aos-duration="2000" data-swiper-parallax="-100">
+       <div class="p">
+            <p>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+                dictum mattis velit, sit amet faucibus felis iaculis nec. Nulla
+                laoreet justo vitae porttitor porttitor. Suspendisse in sem justo.
+                Integer laoreet magna nec elit suscipit, ac laoreet nibh euismod.
+                Aliquam hendrerit lorem at elit facilisis rutrum. Ut at
+                ullamcorper velit. Nulla ligula nisi, imperdiet ut lacinia nec,
+                tincidunt ut libero. Aenean feugiat non eros quis feugiat.
+            </p>
+            <a href="produits.html" class="voirplus ScrollAnimate"><span>Voir plus</span></a>
+        </div>
+        <div class="img  right">
+            <img src="photos/prod5.png" alt="produit-4" width="400px">
+            <span class="price">
+                <p>$5.<small>49</small><br></p>
+                <h2>Seulement</h2>
+            </span>
+        </div>
+      </div>
+    </swiper-slide>
+    <swiper-slide>
+      <div class="title" data-swiper-parallax="-300">Slide 3</div>
+      <div class="subtitle ScrollAnimate" data-swiper-parallax="-200">Subtitle</div>
+      <div class="text ScrollAnimate" data-swiper-parallax="-100">
+        <div class="p">
+            <p class="ScrollAnimate">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Aliquam
+                dictum mattis velit, sit amet faucibus felis iaculis nec. Nulla
+                laoreet justo vitae porttitor porttitor. Suspendisse in sem justo.
+                Integer laoreet magna nec elit suscipit, ac laoreet nibh euismod.
+                Aliquam hendrerit lorem at elit facilisis rutrum. Ut at
+                ullamcorper velit. Nulla ligula nisi, imperdiet ut lacinia nec,
+                tincidunt ut libero. Aenean feugiat non eros quis feugiat.
+            </p>
+            <a href="produits.html" class="voirplus ScrollAnimate"><span>Voir plus</span></a>
+        </div>
+       <div class="img ScrollAnimate">
+            <img src="photos/prod6.png" alt="produit-4" width="400px">
+            <span class="price">
+                <p>$5.<small>79</small><br></p>
+                <h2>Seulement</h2>
+            </span>
+        </div>
+        
+      </div>
+    </swiper-slide>
+  </swiper-container>
+
+    <section class="presentationqlqBurger">
+            <div class="img1" data-aos="fade-up" data-aos-duration="2000">
+                <h2>Mangez Burger King</h2>
+            </div>
+            <div class="img2" data-aos="fade-up" data-aos-duration="2000">
+                <h2>Mangez Burger King</h2>
+            </div>
+            <div class="img3" data-aos="fade-up" data-aos-duration="2000">
+                <h2>Mangez Burger King</h2>
+            </div>
+            <div class="img4" data-aos="fade-up" data-aos-duration="2000">
+                <h2>Mangez Burger King</h2>
+            </div>
+    </section>
+    <section class="qlqProds">
+        <div class="box1" data-aos="fade-up" data-aos-duration="2000">
+            <img src="photos/prod1.png" alt="" width="200px">
+            <div class="text">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto tempore, perferendis nesciunt unde vel impedit </p>
+            </div>
+            <button type="button">Commandez</button>
+            <div class="info">
+                <h2>Reseaux sociaux</h2>
+                <a href="https://wa.me/243853514069" class="first"><img src="photos/wsuplogo.png" alt="logo whatsapp" width="50px"></a>
+                <a href="https://www.facebook.com/KitokoDevWork/about" class="second"><img src="photos/fblogo.png" alt="" width="80px"></a>
+                <a href="www.tiktok.com/@kitokodevwork" class="third"><img src="photos/tiklogo.png" alt="" width="80px"></a>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Necessitatibus totam nam deleniti accusantium quam! Explicabo nisi rem voluptates perspiciatis eius ad tempora voluptatibus laborum saepe. Exercitationem laudantium quae quam. Animi.</p>
+                <i class="fa-solid fa-info" id="i"></i>
+            </div>
+        </div>
+        <div class="box2" data-aos="fade-up" data-aos-duration="2000">
+            <img src="photos/prod2.png" alt="" width="200px">
+            <div class="text">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto tempore, perferendis nesciunt unde vel impedit </p>
+            </div>
+            <button type="button">Commandez</button>
+            <div class="info">
+                <h2>Reseaux sociaux</h2>
+                <a href="https://wa.me/243853514069" class="first"><img src="photos/wsuplogo.png" alt="logo whatsapp" width="50px"></a>
+                <a href="https://www.facebook.com/KitokoDevWork/about" class="second"><img src="photos/fblogo.png" alt="" width="80px"></a>
+                <a href="www.tiktok.com/@kitokodevwork" class="third"><img src="photos/tiklogo.png" alt="" width="80px"></a>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Necessitatibus totam nam deleniti accusantium quam! Explicabo nisi rem voluptates perspiciatis eius ad tempora voluptatibus laborum saepe. Exercitationem laudantium quae quam. Animi.</p>
+                <i class="fa-solid fa-info" id="i"></i>
+            </div>
+        </div>
+        <div class="box3" data-aos="fade-up" data-aos-duration="2000">
+            <img src="photos/prod3.png" alt="" width="200px">
+            <div class="text">
+                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Architecto tempore, perferendis nesciunt unde vel impedit </p>
+            </div>
+            <button type="button">Commandez</button>
+           <div class="info">
+                <h2>Reseaux sociaux</h2>
+                <a href="https://wa.me/243853514069" class="first"><img src="photos/wsuplogo.png" alt="logo whatsapp" width="50px"></a>
+                <a href="https://www.facebook.com/KitokoDevWork/about" class="second"><img src="photos/fblogo.png" alt="" width="80px"></a>
+                <a href="www.tiktok.com/@kitokodevwork" class="third"><img src="photos/tiklogo.png" alt="" width="80px"></a>
+                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Necessitatibus totam nam deleniti accusantium quam! Explicabo nisi rem voluptates perspiciatis eius ad tempora voluptatibus laborum saepe. Exercitationem laudantium quae quam. Animi.</p>
+                <i class="fa-solid fa-info" id="i"></i>
+            </div>
+        </div>
+    </section>
+    <footer> </footer>
+    <script>
+        AOS.init();
+    </script>
+</body>
+</html>
